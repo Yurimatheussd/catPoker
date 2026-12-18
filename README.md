@@ -2,7 +2,11 @@
 
 Planning Poker com tema de gatinhos para estimar tarefas em equipe, em tempo real. Crie uma sala, compartilhe o nome e a senha e escolha entre votação por cartas ou avaliação por critérios.
 
-> Projeto de estudo desenvolvido com apoio de IA (Claude Code).
+**[▶ Jogar agora: catpoker.discloud.app](https://catpoker.discloud.app/)**
+
+> Projeto pessoal desenvolvido com apoio de IA (Claude Code) e já usado pelo meu time.
+>
+> A aplicação também tem uma suíte de testes E2E em Playwright, feita com os agentes do [QA Agents Toolkit](https://github.com/Yurimatheussd/qa-agents-toolkit): [catpoker_automacao_playwright](https://github.com/Yurimatheussd/catpoker_automacao_playwright).
 
 ## Funcionalidades
 
